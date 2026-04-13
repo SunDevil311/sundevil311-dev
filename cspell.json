@@ -1,0 +1,26 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": ["ncurc", "sundevil"],
+  "ignorePaths": [
+    ".gitignore",
+    ".gitattributes",
+    "static/sitemap.xml",
+    "static/robots.txt",
+    "**/node_modules/**",
+    "**/.svelte-kit/**",
+    "**/.vite/**",
+    "**/coverage/**",
+    "**/playwright-report/**"
+  ],
+  "ignoreWords": [],
+  "enableFiletypes": [
+    "javascript",
+    "typescript",
+    "json",
+    "markdown",
+    "html",
+    "svelte"
+  ],
+  "useGitignore": true
+}

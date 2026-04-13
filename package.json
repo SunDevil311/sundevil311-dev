@@ -1,0 +1,58 @@
+{
+  "name": "@sundevil311/sundevil311-dev",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Personal repository for the website of SunDevil311.",
+  "homepage": "https://github.com/SunDevil311/sundevil311-dev#readme",
+  "bugs": {
+    "url": "https://github.com/SunDevil311/sundevil311-dev/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SunDevil311/sundevil311-dev.git"
+  },
+  "license": "CC-BY-4.0 OR GPL-3.0-or-later",
+  "author": "Scott Lopez",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "playwright install && svelte-kit sync || echo ''",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json --watch",
+    "lint": "prettier --check . && eslint .",
+    "format": "prettier --write .",
+    "test:unit": "vitest",
+    "test": "npm run test:unit -- --run && npm run test:e2e",
+    "test:e2e": "playwright test",
+    "upgrade": "ncu -u --format group --color",
+    "check:updates": "ncu --format group --color"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^2.0.5",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.59.1",
+    "@sveltejs/adapter-vercel": "^6.3.3",
+    "@sveltejs/kit": "^2.57.1",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "@types/node": "^25",
+    "@vitest/browser-playwright": "^4.1.4",
+    "autoprefixer": "^10.4.27",
+    "browserslist": "^4.28.2",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-svelte": "^3.17.0",
+    "globals": "^17.5.0",
+    "playwright": "^1.59.1",
+    "postcss": "^8.5.9",
+    "prettier": "^3.8.2",
+    "prettier-plugin-svelte": "^3.5.1",
+    "svelte": "^5.55.3",
+    "svelte-check": "^4.4.6",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.8",
+    "vitest": "^4.1.4",
+    "vitest-browser-svelte": "^2.1.0"
+  }
+}
